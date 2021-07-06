@@ -1,3 +1,5 @@
+Build QtWebkit for WPS
+
 Preparation
 
     Install Qt （from https://github.com/kingsoft-wps/qt5/wiki/Build-Qt-for-WPS)
@@ -8,6 +10,7 @@ Build
 
 Build on Windows
 
+    download https://github.com/kingsoft-wps/qtwebkit/releases/download/v1.0/WebKitLibraries.tar.gz and Extract on ${webkit_source_dir}. Ensure the directory is ${webkit_source_dir}/WebKitLibraries/win or set WEBKIT_LIBRARIES ENV
     qmake -r ${webkit_source_dir} CMAKE_CONFIG="FORCE_DEBUG_INFO=ON USE_LIBJPEG=OFF ENABLE_OPENGL=OFF ENABLE_API_TESTS=OFF ENABLE_TEST_SUPPORT=OFF ENABLE_GEOLOCATION=OFF ENABLE_DEVICE_ORIENTATION=OFF ENABLE_WEBKIT2=OFF ENABLE_TOOLS=OFF"
     JOM /J ${NUMBER_OF_PROCESSORS}
 
@@ -33,5 +36,4 @@ Build on mac(x86_64)
     make /J ${NUMBER_OF_PROCESSORS}
 
 Reference
-
     https://github.com/qtwebkit/qtwebkit/wiki/
